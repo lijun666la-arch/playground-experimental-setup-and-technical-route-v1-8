@@ -1,0 +1,4 @@
+sample,group,reference,observed
+s1,甲组,0,1.4
+s2,乙组,-0.8,NA
+s3,丙组,2.1,2.5

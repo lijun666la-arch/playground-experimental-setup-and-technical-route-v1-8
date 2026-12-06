@@ -1,0 +1,181 @@
+{
+  "case_id": "synthetic-water-loop",
+  "claims": [
+    {
+      "id": "R-reservoir",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "reservoir"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-pump",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "pump"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-split",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "split"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-collector",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "collector"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-E-feed",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-feed"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-E-pump",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-pump"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-E-product",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-product"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-E-return",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-return"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P01",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P01"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P08",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P08"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P02",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P02"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P03",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P03"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P04",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P04"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P05",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P05"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P07",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P07"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    },
+    {
+      "id": "R-P06",
+      "status": "verified",
+      "targets": [
+        {
+          "file": "demo.svg",
+          "id": "P06"
+        }
+      ],
+      "review": "样例按原文对应行和实际图面对象逐项核对。"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "case_id": "synthetic-water-loop",
+  "requirements": [
+    {
+      "id": "R-reservoir",
+      "ask": "储液瓶",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "储液瓶"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "reservoir"
+        }
+      ]
+    },
+    {
+      "id": "R-pump",
+      "ask": "输送泵",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "输送泵"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "pump"
+        }
+      ]
+    },
+    {
+      "id": "R-split",
+      "ask": "分流接口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "split"
+        }
+      ]
+    },
+    {
+      "id": "R-collector",
+      "ask": "收集瓶",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "收集瓶"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "collector"
+        }
+      ]
+    },
+    {
+      "id": "R-E-feed",
+      "ask": "连接 P01 至 P02",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "清水"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-feed",
+          "expect": {
+            "data-from": "reservoir:P01",
+            "data-to": "pump:P02",
+            "data-kind": "material"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "id": "R-E-pump",
+      "ask": "连接 P03 至 P04",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "泵的右出口接分流接口的左端"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-pump",
+          "expect": {
+            "data-from": "pump:P03",
+            "data-to": "split:P04",
+            "data-kind": "material"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "id": "R-E-product",
+      "ask": "连接 P05 至 P06",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口的右端连到收集瓶的左入口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-product",
+          "expect": {
+            "data-from": "split:P05",
+            "data-to": "collector:P06",
+            "data-kind": "material"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "id": "R-E-return",
+      "ask": "连接 P07 至 P08",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "经旁路回到储液瓶"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "E-return",
+          "expect": {
+            "data-from": "split:P07",
+            "data-to": "reservoir:P08",
+            "data-kind": "return"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "id": "R-P01",
+      "ask": "储液瓶右出口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "右出口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P01",
+          "expect": {
+            "data-component": "reservoir",
+            "data-side": "R",
+            "data-role": "outlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P08",
+      "ask": "储液瓶下入口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "下入口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P08",
+          "expect": {
+            "data-component": "reservoir",
+            "data-side": "B",
+            "data-role": "inlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P02",
+      "ask": "输送泵左入口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "左入口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P02",
+          "expect": {
+            "data-component": "pump",
+            "data-side": "L",
+            "data-role": "inlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P03",
+      "ask": "输送泵右出口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "右出口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P03",
+          "expect": {
+            "data-component": "pump",
+            "data-side": "R",
+            "data-role": "outlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P04",
+      "ask": "分流接口左端",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "左端"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P04",
+          "expect": {
+            "data-component": "split",
+            "data-side": "L",
+            "data-role": "inlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P05",
+      "ask": "分流接口右端",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "右端"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P05",
+          "expect": {
+            "data-component": "split",
+            "data-side": "R",
+            "data-role": "outlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P07",
+      "ask": "分流接口下端",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "下端"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P07",
+          "expect": {
+            "data-component": "split",
+            "data-side": "B",
+            "data-role": "outlet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-P06",
+      "ask": "收集瓶左入口",
+      "sources": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "左入口"
+        }
+      ],
+      "expected_targets": [
+        {
+          "file": "demo.svg",
+          "id": "P06",
+          "expect": {
+            "data-component": "collector",
+            "data-side": "L",
+            "data-role": "inlet"
+          }
+        }
+      ]
+    }
+  ],
+  "svg_scopes": [
+    {
+      "file": "demo.svg",
+      "groups": [
+        "layer-nodes",
+        "layer-edges",
+        "layer-interfaces"
+      ]
+    }
+  ]
+}

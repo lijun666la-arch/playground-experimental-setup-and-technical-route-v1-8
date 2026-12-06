@@ -1,0 +1,108 @@
+{
+  "mode": "mechanism",
+  "title": "台架控制关系",
+  "subtitle": "自建示例",
+  "width": 950,
+  "height": 420,
+  "nodes": [
+    {
+      "id": "setting",
+      "label": "设定值",
+      "x": 64,
+      "y": 134,
+      "w": 170,
+      "h": 64,
+      "source": "control-source.txt:2"
+    },
+    {
+      "id": "limit",
+      "label": "限幅开关",
+      "x": 64,
+      "y": 276,
+      "w": 170,
+      "h": 64,
+      "source": "control-source.txt:3"
+    },
+    {
+      "id": "driver",
+      "label": "驱动输出",
+      "x": 390,
+      "y": 190,
+      "w": 170,
+      "h": 64,
+      "source": "control-source.txt:2"
+    },
+    {
+      "id": "light",
+      "label": "观察灯",
+      "x": 710,
+      "y": 190,
+      "w": 170,
+      "h": 64,
+      "source": "control-source.txt:4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "raise",
+      "from": [
+        "setting",
+        "R"
+      ],
+      "to": [
+        "driver",
+        "L"
+      ],
+      "kind": "activation",
+      "source": "control-source.txt:2",
+      "to_offset": 15
+    },
+    {
+      "id": "cut",
+      "from": [
+        "limit",
+        "R"
+      ],
+      "to": [
+        "driver",
+        "L"
+      ],
+      "kind": "inhibition",
+      "source": "control-source.txt:3",
+      "to_offset": -15,
+      "via": [
+        [
+          348,
+          237
+        ]
+      ]
+    },
+    {
+      "id": "unresolved",
+      "from": [
+        "driver",
+        "R"
+      ],
+      "to": [
+        "light",
+        "L"
+      ],
+      "kind": "uncertain",
+      "source": "control-source.txt:4"
+    }
+  ],
+  "legend": [
+    {
+      "kind": "activation",
+      "label": "正向作用"
+    },
+    {
+      "kind": "inhibition",
+      "label": "抑制"
+    },
+    {
+      "kind": "uncertain",
+      "label": "未确认"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "title": "循环水路",
+  "subtitle": "连接示意 · 接口以通用符号表示 · 不按比例",
+  "width": 1000,
+  "height": 590,
+  "nodes": [
+    {
+      "id": "reservoir",
+      "label": "储液瓶",
+      "shape": "tank",
+      "x": 60,
+      "y": 132,
+      "w": 148,
+      "h": 92,
+      "source": "material.md §1,3",
+      "interfaces": [
+        {
+          "id": "P01",
+          "side": "R",
+          "role": "outlet",
+          "label": "储液瓶右出口",
+          "label_at": [
+            216,
+            205
+          ],
+          "source": "material.md §1",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 3
+              },
+              "quote": "右出口"
+            }
+          ]
+        },
+        {
+          "id": "P08",
+          "side": "B",
+          "role": "inlet",
+          "label": "储液瓶下入口",
+          "label_at": [
+            163,
+            246
+          ],
+          "source": "material.md §3",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 5
+              },
+              "quote": "下入口"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "储液瓶"
+        }
+      ]
+    },
+    {
+      "id": "pump",
+      "label": "输送泵",
+      "shape": "circle",
+      "x": 316,
+      "y": 128,
+      "w": 100,
+      "h": 100,
+      "source": "material.md §1–2",
+      "interfaces": [
+        {
+          "id": "P02",
+          "side": "L",
+          "role": "inlet",
+          "label": "输送泵左入口",
+          "label_at": [
+            304,
+            205
+          ],
+          "source": "material.md §1",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 3
+              },
+              "quote": "左入口"
+            }
+          ]
+        },
+        {
+          "id": "P03",
+          "side": "R",
+          "role": "outlet",
+          "label": "输送泵右出口",
+          "label_at": [
+            435,
+            205
+          ],
+          "source": "material.md §2",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 4
+              },
+              "quote": "右出口"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "输送泵"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "label": "分流接口",
+      "x": 520,
+      "y": 147,
+      "w": 140,
+      "h": 62,
+      "source": "material.md §2–3",
+      "interfaces": [
+        {
+          "id": "P04",
+          "side": "L",
+          "role": "inlet",
+          "label": "分流接口左端",
+          "label_at": [
+            498,
+            205
+          ],
+          "source": "material.md §2",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 4
+              },
+              "quote": "左端"
+            }
+          ]
+        },
+        {
+          "id": "P05",
+          "side": "R",
+          "role": "outlet",
+          "label": "分流接口右端",
+          "label_at": [
+            682,
+            205
+          ],
+          "source": "material.md §2",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 4
+              },
+              "quote": "右端"
+            }
+          ]
+        },
+        {
+          "id": "P07",
+          "side": "B",
+          "role": "outlet",
+          "label": "分流接口下端",
+          "label_at": [
+            619,
+            237
+          ],
+          "source": "material.md §3",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 5
+              },
+              "quote": "下端"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口"
+        }
+      ]
+    },
+    {
+      "id": "collector",
+      "label": "收集瓶",
+      "shape": "tank",
+      "x": 792,
+      "y": 132,
+      "w": 148,
+      "h": 92,
+      "source": "material.md §2",
+      "interfaces": [
+        {
+          "id": "P06",
+          "side": "L",
+          "role": "inlet",
+          "label": "收集瓶左入口",
+          "label_at": [
+            766,
+            205
+          ],
+          "source": "material.md §2",
+          "evidence": [
+            {
+              "file": "material.md",
+              "locator": {
+                "kind": "lines",
+                "start": 4
+              },
+              "quote": "左入口"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "收集瓶"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-feed",
+      "from": [
+        "reservoir",
+        "P01"
+      ],
+      "to": [
+        "pump",
+        "P02"
+      ],
+      "kind": "material",
+      "label": "清水",
+      "label_at": [
+        262,
+        154
+      ],
+      "source": "material.md §1",
+      "aligned": true,
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "清水"
+        }
+      ]
+    },
+    {
+      "id": "E-pump",
+      "from": [
+        "pump",
+        "P03"
+      ],
+      "to": [
+        "split",
+        "P04"
+      ],
+      "kind": "material",
+      "source": "material.md §2",
+      "aligned": true,
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "泵的右出口接分流接口的左端"
+        }
+      ]
+    },
+    {
+      "id": "E-product",
+      "from": [
+        "split",
+        "P05"
+      ],
+      "to": [
+        "collector",
+        "P06"
+      ],
+      "kind": "material",
+      "source": "material.md §2",
+      "aligned": true,
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口的右端连到收集瓶的左入口"
+        }
+      ]
+    },
+    {
+      "id": "E-return",
+      "from": [
+        "split",
+        "P07"
+      ],
+      "to": [
+        "reservoir",
+        "P08"
+      ],
+      "via": [
+        [
+          590,
+          294
+        ],
+        [
+          134,
+          294
+        ]
+      ],
+      "kind": "return",
+      "label": "旁路回流",
+      "label_at": [
+        363,
+        279
+      ],
+      "source": "material.md §3",
+      "evidence": [
+        {
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "经旁路回到储液瓶"
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "kind": "material",
+      "label": "主水路"
+    },
+    {
+      "kind": "return",
+      "label": "回流"
+    }
+  ],
+  "mode": "apparatus",
+  "detail": {
+    "key": "A",
+    "title": "A  接口连接局部放大",
+    "edge": "E-feed",
+    "window": [
+      196,
+      164,
+      132,
+      28
+    ],
+    "x": 60,
+    "y": 332,
+    "w": 478,
+    "h": 158
+  },
+  "interface_key": {
+    "x": 558,
+    "y": 332,
+    "w": 382,
+    "h": 158
+  },
+  "case_id": "synthetic-water-loop"
+}

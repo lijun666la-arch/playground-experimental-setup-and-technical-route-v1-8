@@ -1,0 +1,12 @@
+{
+  "title":"合成读数比较",
+  "kind":"bar",
+  "x_column":"group",
+  "x_label":"样本组",
+  "y_label":"读数 (a.u.)",
+  "row_key":"sample",
+  "series":[
+    {"column":"reference","label":"参考"},
+    {"column":"observed","label":"观测"}
+  ]
+}

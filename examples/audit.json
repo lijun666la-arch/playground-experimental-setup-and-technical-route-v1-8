@@ -1,0 +1,173 @@
+{
+  "case_id": "synthetic-water-loop",
+  "fields": [
+    {
+      "path": "/status",
+      "type": "string",
+      "enum": [
+        "complete",
+        "partial",
+        "failed"
+      ]
+    },
+    {
+      "path": "/figure",
+      "type": "string",
+      "equals": "demo.svg"
+    }
+  ],
+  "files": [
+    "demo.svg"
+  ],
+  "figures": [
+    {
+      "svg": "demo.svg",
+      "evidence": [
+        {
+          "id": "reservoir",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "储液瓶"
+        },
+        {
+          "id": "pump",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "输送泵"
+        },
+        {
+          "id": "split",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口"
+        },
+        {
+          "id": "collector",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "收集瓶"
+        },
+        {
+          "id": "E-feed",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "清水"
+        },
+        {
+          "id": "E-pump",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "泵的右出口接分流接口的左端"
+        },
+        {
+          "id": "E-product",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "分流接口的右端连到收集瓶的左入口"
+        },
+        {
+          "id": "E-return",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "经旁路回到储液瓶"
+        },
+        {
+          "id": "P01",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "右出口"
+        },
+        {
+          "id": "P08",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "下入口"
+        },
+        {
+          "id": "P02",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 3
+          },
+          "quote": "左入口"
+        },
+        {
+          "id": "P03",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "右出口"
+        },
+        {
+          "id": "P04",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "左端"
+        },
+        {
+          "id": "P05",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "右端"
+        },
+        {
+          "id": "P07",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 5
+          },
+          "quote": "下端"
+        },
+        {
+          "id": "P06",
+          "file": "material.md",
+          "locator": {
+            "kind": "lines",
+            "start": 4
+          },
+          "quote": "左入口"
+        }
+      ]
+    }
+  ]
+}
